@@ -7,3 +7,6 @@
     - name: create a user 
       name: sai
       state: present
+
+  # user creation task completed
+  
