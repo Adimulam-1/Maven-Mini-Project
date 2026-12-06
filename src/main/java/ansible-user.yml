@@ -1,0 +1,9 @@
+---
+- name: create ansible user
+  hosts: all
+  become: yes
+
+  tasks: 
+    - name: create a user 
+      name: sai
+      state: present
